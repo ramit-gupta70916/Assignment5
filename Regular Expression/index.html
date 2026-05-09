@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Regular Expression</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #eef2f7;
+            text-align: center;
+        }
+
+        h1 {
+            background: #222;
+            color: white;
+            padding: 15px;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .box {
+            background: white;
+            width: 300px;
+            margin: 15px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        input {
+            width: 90%;
+            padding: 8px;
+            margin: 6px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            padding: 8px 15px;
+            margin: 5px;
+            border: none;
+            border-radius: 5px;
+            background: #28a745;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #218838;
+        }
+
+        .output {
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .error {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Regular Expression </h1>
+
+<div class="container">
+
+    <!--  Email -->
+    <div class="box">
+        <h3>Email Validation</h3>
+        <input type="text" id="email" placeholder="Enter Email">
+        <button onclick="checkEmail()">Validate</button>
+        <p id="out1" class="output"></p>
+    </div>
+
+    <!-- Password -->
+    <div class="box">
+        <h3>Password Validation</h3>
+        <input type="text" id="password" placeholder="Enter Password">
+        <button onclick="checkPassword()">Validate</button>
+        <p id="out2" class="output"></p>
+    </div>
+
+    <!-- Mobile -->
+    <div class="box">
+        <h3>Mobile Validation</h3>
+        <input type="text" id="mobile" placeholder="Enter Mobile Number">
+        <button onclick="checkMobile()">Validate</button>
+        <p id="out3" class="output"></p>
+    </div>
+
+    <!-- Extract Numbers -->
+    <div class="box">
+        <h3>Extract Numbers</h3>
+        <input type="text" id="text1" placeholder="Enter Text">
+        <button onclick="extractNumbers()">Extract</button>
+        <p id="out4" class="output"></p>
+    </div>
+
+    <!-- Replace Spaces -->
+    <div class="box">
+        <h3>Replace Spaces</h3>
+        <input type="text" id="text2" placeholder="Enter Text">
+        <button onclick="replaceSpaces()">Replace</button>
+        <p id="out5" class="output"></p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>OOP Output Program</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #eef;
+            text-align: center;
+        }
+
+        .box {
+            background: white;
+            padding: 15px;
+            margin: 15px auto;
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        input {
+            width: 90%;
+            padding: 8px;
+            margin: 5px;
+        }
+
+        button {
+            padding: 8px;
+            background: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .output {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>OOP JavaScript Output</h1>
+
+<!-- Class Student -->
+<div class="box">
+    <h3>Student</h3>
+    <input id="name" placeholder="Enter Name">
+    <input id="roll" placeholder="Enter Roll No">
+    <input id="marks" placeholder="Enter Marks">
+    <button onclick="studentOutput()">Show Output</button>
+    <p id="out1" class="output"></p>
+</div>
+
+<!-- Inheritance Manager -->
+<div class="box">
+    <h3>Manager</h3>
+    <input id="eid" placeholder="Emp ID">
+    <input id="ename" placeholder="Name">
+    <input id="sal" placeholder="Salary">
+    <input id="dept" placeholder="Department">
+    <button onclick="managerOutput()">Show Output</button>
+    <p id="out2" class="output"></p>
+</div>
+
+<!-- Encapsulation Bank -->
+<div class="box">
+    <h3>Bank</h3>
+    <input id="amt" placeholder="Enter Amount">
+    <button onclick="deposit()">Deposit</button>
+    <button onclick="withdraw()">Withdraw</button>
+    <button onclick="balance()">Balance</button>
+    <p id="out3" class="output"></p>
+</div>
+
+<!-- Constructor Car -->
+<div class="box">
+    <h3>Car</h3>
+    <input id="brand" placeholder="Brand">
+    <input id="model" placeholder="Model">
+    <input id="price" placeholder="Price">
+    <button onclick="carOutput()">Show Output</button>
+    <p id="out4" class="output"></p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
